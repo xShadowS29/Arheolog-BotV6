@@ -4,6 +4,8 @@
 
 🤖 Bot automat pentru jobul Arheolog (SA-MP): /work, cele 3 sarcini, mers la artefact, click-uri, întoarcere la start.
 
+VIDEO: https://youtu.be/vpEHo5-PCQQ?is=b8QJuyBt1AkziwvX
+
 📋 Cerințe: SA-MP, MoonLoader, SAMPFUNCS, SAMP.Lua, mimgui.
 
 
@@ -28,6 +30,7 @@ Pune ArheologBotV6.lua în moonloader, și Editor_harta în folderul Config din 
 
 /arhunlearn 🧹 șterge obstacolele învățate
 
+VIDEO: https://youtu.be/vpEHo5-PCQQ?is=b8QJuyBt1AkziwvX
 
 ⚙️ Setări
 
@@ -43,6 +46,8 @@ Pune ArheologBotV6.lua în moonloader, și Editor_harta în folderul Config din 
 
 
 Folosești botul pe propria răspundere. Boții pot încălca regulamentul serverului. xShady nu răspunde pentru ban, jail sau alte consecințe.
+
+VIDEO: https://youtu.be/vpEHo5-PCQQ?is=b8QJuyBt1AkziwvX
 
 
 💬 Discord: xshady029
