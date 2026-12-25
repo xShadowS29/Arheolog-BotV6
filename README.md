@@ -27,4 +27,7 @@ Cerințe: SA-MP, MoonLoader, SAMPFUNCS, SAMP.Lua, mimgui. Pune `ArheologBotV6.lu
 ## Atenție
 Folosești botul pe propria răspundere. Boții pot încălca regulamentul serverului. xShady nu răspunde pentru ban, jail sau alte consecințe.
 
+Pagina botului: https://github.com/xShadowS29/Arheolog-BotV6
+Descărcare ZIP: https://github.com/xShadowS29/Arheolog-BotV6/archive/refs/heads/main.zip
+
 Discord: xshady029
