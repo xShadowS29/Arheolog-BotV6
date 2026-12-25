@@ -1,9 +1,12 @@
 ArheologBot v6 | by xShady
 Bot automat pentru jobul Arheolog (SA-MP): /work, cele 3 sarcini, mers la artefact, click-uri, întoarcere la start.
 
-Instalare
+Cerinte:
+SA-MP, MoonLoader, SAMPFUNCS, SAMP.Lua, mimgui. 
 
-Cerințe: SA-MP, MoonLoader, SAMPFUNCS, SAMP.Lua, mimgui. Pune ArheologBotV6.lua în moonloader, si Editor_harta in fisierul Config din Moonloader.
+Instalare: 
+
+Pune ArheologBotV6.lua în moonloader, si Editor_harta in fisierul Config din Moonloader.
 
 Utilizare
 
