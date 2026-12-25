@@ -10,8 +10,11 @@ Pune ArheologBotV6.lua în moonloader, și Editor_harta în folderul Config din 
 🕹️ Utilizare
 
 /arh 📜 meniul
+
 /arhgo sau F9 ▶️⏹️ pornit/oprit
+
 /arhscan 🔍 salvează obiectele din zonă
+
 /arhmap 🗺️ salvează ultimul traseu (mod fără hartă)
 /arhignore 🚫 ignoră un obiect
 /arhunlearn 🧹 șterge obstacolele învățate
